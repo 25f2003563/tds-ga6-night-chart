@@ -1,0 +1,4 @@
+AGENT_PROMPT.md
+*.log
+.claude/
+chart_raw*.json
