@@ -1,4 +1,6 @@
 AGENT_PROMPT.md
 *.log
+run_log.txt
+DONE
 .claude/
 chart_raw*.json
